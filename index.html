@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopkeeper Toolkit — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the Shopkeeper Toolkit Android app." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #555;
+      --accent: #2f7a6e;
+      --border: #e5e5e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --fg: #e6e6e6;
+        --muted: #a0a0a0;
+        --accent: #6fbfae;
+        --border: #2a2a2a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      margin: 0;
+      padding: 0;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin: 0 0 8px;
+      color: var(--accent);
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-top: 32px;
+      margin-bottom: 8px;
+      color: var(--fg);
+    }
+    p, li { color: var(--fg); }
+    p { margin: 8px 0 12px; }
+    ul { padding-left: 22px; margin: 4px 0 12px; }
+    li { margin: 4px 0; }
+    .effective {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+    a { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    code {
+      background: rgba(127, 127, 127, 0.15);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy Policy — Shopkeeper Toolkit</h1>
+    <p class="effective"><strong>Effective date:</strong> 18 July 2026</p>
+  </header>
+
+  <section>
+    <p>
+      This privacy policy explains how the <strong>Shopkeeper Toolkit</strong> Android application
+      (package name <code>com.shopkeeper.toolkit</code>) handles your information. Shopkeeper Toolkit
+      is designed as a fully offline business tool for shop owners. It does not use ads, does not
+      run third-party analytics, and does not send your business data to any server operated by the
+      developer.
+    </p>
+  </section>
+
+  <section>
+    <h2>1. Information the app collects</h2>
+    <p>The app does not collect any information from you and send it to the developer or any third party. Everything you enter — customers, products, invoices, expenses, credit entries, business settings — is created by you and stays on your device.</p>
+    <p>Specifically, the developer of Shopkeeper Toolkit does not receive:</p>
+    <ul>
+      <li>Your name, phone number, email, or any identifier</li>
+      <li>Your customers' names, phone numbers, or addresses</li>
+      <li>Your sales, invoices, expenses, inventory, or credit records</li>
+      <li>Your device ID, advertising ID, or IP address</li>
+      <li>Any analytics, usage telemetry, or crash reports</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. Where your data is stored</h2>
+    <p>All data you enter is stored locally on your device inside the app's private storage using the Android Room database. This storage is only accessible to the Shopkeeper Toolkit app on your device and is protected by the standard Android application sandbox.</p>
+    <p>Files that the app generates on your behalf — PDF invoices, exported CSV/Excel reports, backup ZIPs — are saved to your device's local storage when you explicitly export or share them.</p>
+  </section>
+
+  <section>
+    <h2>3. Optional Google Drive backup</h2>
+    <p>The app offers an optional Google Drive backup feature. This feature is off by default. If you enable it and sign in with your Google account:</p>
+    <ul>
+      <li>Backup ZIP files are uploaded to a hidden folder on <em>your own Google Drive</em> using the <code>drive.appdata</code> OAuth scope. This folder is only visible to Shopkeeper Toolkit and does not appear in your normal Drive UI.</li>
+      <li>Only the app can read or write files in that folder. The developer of Shopkeeper Toolkit cannot see them.</li>
+      <li>You can disable backup at any time from Settings. You can also delete uploaded backups by revoking the app's access from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account permissions page</a>.</li>
+    </ul>
+    <p>Google Drive is provided by Google LLC and is subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>4. Permissions the app requests</h2>
+    <ul>
+      <li><strong>Camera</strong> — used only when you open the barcode / QR scanner inside the app. Frames are processed on-device to decode the code and are never stored or transmitted.</li>
+      <li><strong>Internet</strong> — used only when you opt in to Google Drive backup, to upload and download ZIP files to and from <em>your own</em> Google Drive.</li>
+      <li><strong>Storage / Media</strong> — used to save PDF invoices, backup ZIPs, and any product or signature images you attach.</li>
+      <li><strong>Notifications</strong> — used to remind you of upcoming or overdue customer payments that you set up inside the app.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Sharing of data</h2>
+    <p>Because the developer does not collect any personal or business data, none is shared, sold, or disclosed to any third party. Sharing happens only when you explicitly do so — for example, sharing an invoice PDF over WhatsApp, email, or by exporting a report.</p>
+  </section>
+
+  <section>
+    <h2>6. Data retention and deletion</h2>
+    <p>Your data stays on your device until you delete individual entries, clear the app's storage from Android settings, or uninstall the app.</p>
+    <p>Uninstalling the app removes all local data. If you had enabled Google Drive backup, backups previously uploaded to your Drive appDataFolder can be removed by revoking the app's access from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account permissions page</a>.</p>
+  </section>
+
+  <section>
+    <h2>7. Security</h2>
+    <p>Data on your device is protected by the Android application sandbox, so no other app on your device can read Shopkeeper Toolkit's private storage without root access. Backup uploads to Google Drive travel over HTTPS. You are responsible for keeping your device secure with a lock screen PIN, pattern, biometric, or password.</p>
+  </section>
+
+  <section>
+    <h2>8. Children's privacy</h2>
+    <p>Shopkeeper Toolkit is a tool for business owners and is not directed to children under 18. The app does not knowingly collect information from children.</p>
+  </section>
+
+  <section>
+    <h2>9. Changes to this policy</h2>
+    <p>This policy may be updated from time to time. The effective date at the top of this page will reflect the latest revision. Material changes will be communicated in the app's release notes.</p>
+  </section>
+
+  <section>
+    <h2>10. Contact</h2>
+    <p>If you have questions about this policy or how the app handles data, contact the developer at:</p>
+    <p><strong>Babalesh Kumar</strong><br />
+    <a href="mailto:REPLACE_WITH_YOUR_CONTACT_EMAIL">REPLACE_WITH_YOUR_CONTACT_EMAIL</a></p>
+  </section>
+
+  <footer>
+    <p>Shopkeeper Toolkit — <code>com.shopkeeper.toolkit</code> — Effective 18 July 2026.</p>
+  </footer>
+</main>
+</body>
+</html>
